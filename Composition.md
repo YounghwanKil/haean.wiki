@@ -31,3 +31,6 @@ haean tools exam-build data/exam-plan.json --composition-packet runs/composition
 ## 실제 선택 문항 실행 확인
 
 네 과목의 40슬롯 계획에서 단독 문항 1개씩 작성·독립 검토·평가를 실행했습니다. 추리논증과 자료해석은 한 번씩 수정 후 재풀이했고, 네 건 모두 사람 검토 대기입니다. 오답 기능과 난도 설명의 잔여 문제는 보존했습니다. [실행 조건·결과·범위](https://github.com/YounghwanKil/haean/blob/main/docs/COMPOSITION_MODEL_SMOKE.md)를 확인하세요. 총 4문항의 연결 시험이며 160문항 완성이나 전문가·한글 렌더 검증은 아닙니다.
+
+
+7급 세 과목도 공통지문 한 쌍씩 총 6문항을 실제 작성·새 세션 풀이·편집·평가했습니다. 자동 실행의 기계·모델 검토에서는 A/B가 발견되지 않았지만, 사후 원문쌍 비교에서 상황판단 한 문항의 구조 반복을 B로 기록해 해당 묶음을 수정 필요 상태로 바꿨습니다. C급 편집·선지·난도 과제도 남았습니다. 특히 평가 입력에 개별 슬롯의 유형·난도가 빠진 한계를 확인해 원 점수를 보존했습니다. [7급 실제 실행 범위와 한계](https://github.com/YounghwanKil/haean/blob/main/docs/PSAT7_SHARED_MODEL_SMOKE.md)를 참고하세요. 75문항 완성이나 전문가·한글 인쇄 승인은 아닙니다.
