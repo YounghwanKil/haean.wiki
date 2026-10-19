@@ -18,6 +18,10 @@ LEET 언어이해는 아래의 별도 파일럿 범위로 지원합니다. PSAT 
 
 명세 예시와 유형 대응, 별도 참고 색인, 실패 기록은 [트랙 통합 안내](https://github.com/YounghwanKil/haean/blob/main/docs/TRACK_INTEGRATION.md)를 확인하세요. 구현 완료와 출제 성능 향상은 별도로 검증합니다.
 
+## 회차 전체의 형식·내용설계
+
+별도 선택 기능인 `compose`는 로컬 규칙으로 40슬롯의 형식·내용설계를 만듭니다. LEET 추리논증과 PSAT 5급 세 과목을 지원하며, 기존 배정표의 ID·유형·난도·공통지문을 명시적으로 연결한 뒤 작성·검토합니다. PSAT 7급·언어이해는 기존 경로를 유지합니다. [회차 설계 사용법](Composition)을 참고하세요.
+
 ## PSAT 검토와 언어이해 파일럿
 
 PSAT 검토는 공통 독립 풀이·편집 역할에 급수·과목별 지침을 자동 연결한다. [과목별 검토 기준](https://github.com/YounghwanKil/haean/blob/main/docs/PSAT_REVIEW.md)을 참고한다. 새 지침의 실행 결과를 이전 회차에 소급하지 않는다.
