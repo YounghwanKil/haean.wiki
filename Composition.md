@@ -16,3 +16,8 @@ haean tools exam-build data/exam-plan.json --composition-packet runs/composition
 현재 이 연결은 40문항과 하·중·상 계획 난도를 지원합니다. PSAT 7급·언어이해·composition 회차 재개는 지원 범위 밖이며 기존 경로를 유지합니다. 프로필 형식과 슬롯 대응 예시는 [상세 문서](https://github.com/YounghwanKil/haean/blob/main/docs/COMPOSITION.md)를 확인하세요.
 
 코드 테스트·설계 재현·ID 연결 확인은 문항 품질이나 전문가 승인, 실제 한글 렌더 확인과 별개입니다.
+
+
+## 실제 선택 문항 실행 확인
+
+네 과목의 40슬롯 계획에서 단독 문항 1개씩 작성·독립 검토·평가를 실행했습니다. 추리논증과 자료해석은 한 번씩 수정 후 재풀이했고, 네 건 모두 사람 검토 대기입니다. 오답 기능과 난도 설명의 잔여 문제는 보존했습니다. [실행 조건·결과·범위](https://github.com/YounghwanKil/haean/blob/main/docs/COMPOSITION_MODEL_SMOKE.md)를 확인하세요. 총 4문항의 연결 시험이며 160문항 완성이나 전문가·한글 렌더 검증은 아닙니다.
