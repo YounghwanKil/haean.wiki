@@ -6,5 +6,6 @@
 - [회차 설계 연결](Composition)
 - [데이터 관리](Knowledge)
 - [정제 참고자료 연결](Reference-Data)
+- [과거 검토 사례 연결](Review-Cases)
 - [한글 출력](Layout)
 - [평가·개선](Evaluation)
