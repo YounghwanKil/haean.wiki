@@ -13,7 +13,7 @@ haean tools exam-build data/exam-plan.json --composition-packet runs/composition
 
 원래 배정표가 기준입니다. 문항 번호와 stable ID를 따로 유지하며, 외부 유형·난도·세트는 명시 대응합니다. 설계의 정답 번호에 맞추려고 논리를 바꾸지 않습니다. 작성·검토·조립에서 입력과 후보 버전을 확인하고 독립 풀이에는 제작 설계를 전달하지 않습니다. 변경·파손된 파일에 이전 검토 가능 상태를 재사용하지 않습니다.
 
-현재 이 연결은 40문항과 하·중·상 계획 난도를 지원합니다. PSAT 7급·언어이해·composition 회차 재개는 지원 범위 밖이며 기존 경로를 유지합니다. 프로필 형식과 슬롯 대응 예시는 [상세 문서](https://github.com/YounghwanKil/haean/blob/main/docs/COMPOSITION.md)를 확인하세요.
+현재 이 연결은 40문항과 하·중·상 계획 난도를 지원합니다. PSAT 7급·언어이해는 기존 제작 경로를 유지합니다. composition 회차는 `haean tools exam-resume 이전회차 --out 새회차`로 원 기록을 보존하며 이어갈 수 있습니다. 완료 묶음의 검토와 설계 연결을 확인해 재사용하고 미완료 묶음만 새 실행에서 처리합니다. 입력·코드가 달라진 설계, 누락된 검토 연결, 별도 `--replacement`는 거절합니다. [재개 사용법](https://github.com/YounghwanKil/haean/blob/main/docs/PRODUCTION.md#외부-회차-설계를-사용한-실행-재개)을 참고하세요. 프로필 형식과 슬롯 대응 예시는 [상세 문서](https://github.com/YounghwanKil/haean/blob/main/docs/COMPOSITION.md)를 확인하세요.
 
 코드 테스트·설계 재현·ID 연결 확인은 문항 품질이나 전문가 승인, 실제 한글 렌더 확인과 별개입니다.
 
