@@ -2,6 +2,7 @@
 - [설치](Installation)
 - [사용법](Usage)
 - [제작 흐름](Workflow)
+- [사람 검토와 의견 회수](Human-Review)
 - [회차 설계 연결](Composition)
 - [데이터 관리](Knowledge)
 - [정제 참고자료 연결](Reference-Data)
