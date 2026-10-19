@@ -28,6 +28,8 @@ LEET 언어이해는 아래의 별도 파일럿 범위로 지원합니다. PSAT 
 
 PSAT 검토는 공통 독립 풀이·편집 역할에 급수·과목별 지침을 자동 연결한다. [과목별 검토 기준](https://github.com/YounghwanKil/haean/blob/main/docs/PSAT_REVIEW.md)을 참고한다. 새 지침의 실행 결과를 이전 회차에 소급하지 않는다.
 
+자료해석의 정상 계산과 오독 계산이 실제로 다른 판정을 만드는지 확인하려면 `haean tools distractor-check CANDIDATE SIDECAR`를 선택적으로 사용한다. 현행 파일 해시·선지 원문에 연결한 식의 정확값과 진위 변화를 출력한다. 계산값이 달라도 진위는 같을 수 있다. 원자료 전사·오답 유인·최종 정답이나 승인 여부는 별도 검토하며, 이 자료를 블라인드 풀이에 전달하지 않는다. [입력 형식과 사용 예](https://github.com/YounghwanKil/haean/blob/main/docs/DISTRACTOR_CHECKS.md)를 참고한다.
+
 LEET 언어이해는 `$haean-reading`으로 파일럿을 작성·검토할 수 있다. 현재 기본 문항 스키마·고정 평가·HWP 자동 출력에 정식 통합된 상태는 아니다. 추리논증으로 표시하여 기존 평가 점수를 사용하지 않는다.
 
 언어이해의 텍스트형 `book.json`도 `haean tools review-packet 회차/book.json --out 새패킷`과 `review-collect 새패킷 실제응답.json`으로 팀 의견을 수집할 수 있다. 공통지문을 세 문항 앞에 한 번 표시하고 정답·해설을 분리한다. book 해시·지문 ID·문항 위치·실제 번호를 함께 확인하며, 패킷 ID는 해당 book 버전의 식별자다. 공통지문 수정 뒤에는 연결된 모든 문항을 재검토한다. 기존 candidate용 `feedback`·`human-checkpoint`에 언어이해를 넣지 않는다. 수집은 사람의 전문성·난도·한글 인쇄 확인이나 납품 승인을 인증하지 않는다.
